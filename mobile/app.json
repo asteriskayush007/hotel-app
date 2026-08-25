@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Hotel Leasing & Acquisition",
+    "slug": "hotel-leasing-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.hotelapp.leasing"
+    }
+  }
+}
